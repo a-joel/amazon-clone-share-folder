@@ -1,0 +1,9 @@
+Login test in API in progress the video holded on 40:15 seconds
+
+Credentials: {
+    "name": "joel",
+    "email": "joelvijay319@gmail.com",
+    "password": "joel333@"
+}
+
+<charctername><333><@>
