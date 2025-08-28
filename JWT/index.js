@@ -10,7 +10,7 @@ const productRouter = require('./routes/products-route');
 
 //Middlewares for using the file and packages that i have imported in the other folders
 app.use(express.json());
-app.use(usersRouter);
+app.use(usersRouter.use(cors));
 app.use('/products', productRouter);
 app.use(cors());
 

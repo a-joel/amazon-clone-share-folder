@@ -53,7 +53,7 @@ router.put('/update-products/:id', async (req, res) => {
                 res.status(200).send({message: `Product ${id} has been updated`, data: updatedProduct});
         }catch(error){
                 console.log(error);
-                res.send({message: error}).
+                res.send({message: error});
                 
         }
 })

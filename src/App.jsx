@@ -7,6 +7,7 @@ import SignIn from './components/signin/SignIn'
 import Dashboard from './components/dashboard/Dashboard';
 import ProtectedRoutes from './components/ProtectedRoutes';
 import Register from './components/register/Register';
+import Check from './Check';
 export default function App() {
   return (
     <div>
@@ -20,6 +21,7 @@ export default function App() {
         <Route path='/dashboard' element={ <ProtectedRoutes>
           <Dashboard /> 
         </ProtectedRoutes>} />
+        <Route path='/check' element={<Check />} />
       </Routes>
     </div>
   )

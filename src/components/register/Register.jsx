@@ -5,7 +5,7 @@ const handleSubmit = (e) =>{
 }
 function Register() {
   return (
-    <div>
+    <div> 
       <div className="sign-in-container">
       <form className="form" onSubmit={() => handleSubmit}>
         <p id="heading">Sign Up</p>
